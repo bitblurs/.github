@@ -5,7 +5,7 @@
 <h1 align="center">BitBlur</h1>
 <p align="center"><b>Blur the bits.</b></p>
 
-BitBlur is an independent studio in Lakewood, Colorado. We make software, games and original films, and share the tools that bring them to life.
+BitBlur is an independent studio in Denver, Colorado. We make software, games and original films, and share the tools that bring them to life.
 
 ### What we make
 
